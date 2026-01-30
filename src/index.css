@@ -1,0 +1,241 @@
+ body{
+  background-color: rgb(199, 248, 226);}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header{
+    background-color: rgb(49, 185, 105);
+    color: rgba(0, 35, 21, 0.859);
+    padding:1%; 
+    display: flex;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold',sans-serif;
+    gap: 10px;
+}
+.navbar{
+  background-color: rgb(0, 0, 0);
+  padding: 0.6%;
+  color: rgb(255, 255, 255);
+}
+
+.navbar ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20%;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight:bold;
+  text-decoration: none;
+}
+.navbar li a{
+  text-decoration: none;
+  color: #f3ffee;
+}
+.text{
+  color: rgb(0, 0, 0);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 32px;
+}
+.card {
+  background:linear-gradient(to bottom, rgb(40, 195, 108),rgb(199, 248, 226));
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  padding: 0.5%;
+  border-bottom: solid 4px rgb(236, 255, 240);
+}
+.content{
+  display: flex;
+  align-items: center;
+  justify-content:space-between ;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+.content p{
+  color: rgba(0, 0, 0, 0.565);
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.text-area{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 50%;
+}
+
+.content button{
+  cursor: pointer;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  width: 40%;
+  background-color: rgb(210, 246, 250);
+  margin-top: 30px;
+  padding: 14px 30px;
+  color:rgb(2, 46, 28)
+}
+
+.content button:hover{
+  padding: 20px 35px;
+  background-color: rgb(203, 255, 238);
+  box-shadow: 12px 4px 10px rgb(5, 125, 45);
+  transition: all 0.3s ease;
+}
+
+.logo {
+  height: 60px; 
+  border-radius:50px;
+  width: 50px;
+  padding-top:12px ;
+}
+.photo{
+
+  width: 130%; 
+  max-width: 600px;
+  height: 400px;
+}
+
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-area {
+    max-width: 100%;
+    text-align: center;
+  }
+  .photo {
+    width: 70%;
+    height: 200px;
+  }
+  .navbar ul {
+    flex-direction:column; 
+    align-items: center;
+  }
+  .navbar li {
+    margin: 2px 0;
+  }
+  .content button{
+margin-left: 30%;
+  }
+}
+.coursecontainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  width: 100%;
+  margin-top: 20px;
+}
+.course {
+  box-shadow: 12px 10px 20px rgb(112, 225, 112);
+  background: linear-gradient(to bottom left, rgb(108, 249, 169),rgb(243, 255, 249));
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(27, 57, 34);
+  margin-left: 9px;
+  margin-right: 9px;
+}
+.h2body{
+  text-align: center;
+  padding: 20px;
+}
+.aboutgoa{
+padding: 40px 6%;
+margin-top: 50px;
+}
+.aboutgoa h2{
+  font-size:2.2rem ;
+  margin-bottom: 20px;
+}
+.goacontent p{
+  font-size: 1.4rem;
+}
+.footer{
+  background:linear-gradient(to bottom , rgba(76, 149, 71, 0.801),rgb(0, 30, 11));
+  color: white;
+  padding: 40px 0 20px 0 ;
+  margin-top: 50px;
+}
+.footsecttion{
+  display: flex;
+  justify-content:space-around ;
+  flex-wrap: wrap;
+  max-width: 100%;
+  padding: 1px;
+}
+.bottom{
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+.soclinks a {
+color: white;
+text-decoration: none;
+margin: 4px;
+}
+
+.mode-btn {
+  margin-left: auto;
+  padding: 1px 15px;
+  border-radius: 10px;
+  border: none;;
+  background-color: rgb(0, 0, 0);
+  color: aliceblue;
+}
+
+.dark {
+  background-color: #001906;
+  color: #ffffff;
+}
+.dark .header {
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+.dark .navbar {
+  background-color: #5f5f5f;
+  color: #ffffff;
+}
+
+.dark .card {
+  background: linear-gradient(to bottom, #6d6d6d, #001906);
+  color: #ffffff;
+}
+
+.dark .course {
+  background: linear-gradient(to bottom left, #6b6b6b, #005835);
+  color: #ffffff;
+}
+
+.dark .footer {
+  background: linear-gradient(to bottom , #034100, #111111);
+  color: #ffffff;
+}
+
+.dark .mode-btn {
+  background-color: #444;
+  color: #ffffff;
+}
+.dark .soclinks a {
+  color: #ffffff;
+}
+.dark .text {
+  color: aliceblue;
+}
+.dark p{
+  color: rgba(240, 248, 255, 0.888);
+}
+
+a{
+  text-decoration: none;
+  color: #001906;
+}
